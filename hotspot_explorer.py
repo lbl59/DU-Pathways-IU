@@ -21,6 +21,31 @@ def _load_image_as_data_uri(path: Path) -> tuple[str, int, int]:
     return f"data:image/jpeg;base64,{b64}", width, height
 
 
+def _clicked_hotspot_id(event, hotspots: list[dict]) -> str | None:
+    """Return the id of the hotspot marker the user clicked, if any.
+
+    The hotspot markers are the only trace in the figure, so the clicked
+    point's index maps directly onto ``hotspots``. ``customdata`` is used as a
+    fallback; Streamlit may return it either as a plain string or as a
+    one-element list, so both shapes are handled.
+    """
+    if not event:
+        return None
+    points = (event.get("selection") or {}).get("points") or []
+    if not points:
+        return None
+    clicked = points[0]
+
+    index = clicked.get("point_index", clicked.get("point_number"))
+    if isinstance(index, int) and 0 <= index < len(hotspots):
+        return hotspots[index]["id"]
+
+    customdata = clicked.get("customdata")
+    if isinstance(customdata, (list, tuple)):
+        customdata = customdata[0] if customdata else None
+    return customdata if isinstance(customdata, str) else None
+
+
 def render_hotspot_explorer(
     *,
     page_heading: str,
@@ -121,13 +146,15 @@ def render_hotspot_explorer(
         )
     )
 
-    fig.update_xaxes(visible=False, range=[0, img_w])
-    fig.update_yaxes(visible=False, range=[img_h, 0], scaleanchor="x")
+    # Lock both axes so the figure cannot be zoomed or panned; scrolling the
+    # page just scrolls past the figure instead of resizing it.
+    fig.update_xaxes(visible=False, range=[0, img_w], fixedrange=True)
+    fig.update_yaxes(visible=False, range=[img_h, 0], scaleanchor="x", fixedrange=True)
     fig.update_layout(
         margin=dict(l=0, r=0, t=0, b=0),
         height=760,
         plot_bgcolor="white",
-        dragmode="pan",
+        dragmode=False,
     )
 
     selected_key = f"{state_key}_selected_id"
@@ -147,17 +174,18 @@ def render_hotspot_explorer(
             on_select="rerun",
             selection_mode=("points",),
             key=plot_key,
-            config={"scrollZoom": True, "displayModeBar": True},
+            config={
+                "scrollZoom": False,
+                "doubleClick": False,
+                "displayModeBar": False,
+                "showAxisDragHandles": False,
+            },
         )
 
-        # A click on a marker updates the selected callout. Plotly reports
-        # customdata per-point as a list (e.g. ["panel_b_ideal"]), so unwrap it.
-        if event and event.get("selection", {}).get("points"):
-            clicked = event["selection"]["points"][0]
-            clicked_customdata = clicked.get("customdata")
-            clicked_id = clicked_customdata[0] if clicked_customdata else None
-            if clicked_id in id_to_hotspot:
-                st.session_state[selected_key] = clicked_id
+        # A click on a marker updates the selected callout.
+        clicked_id = _clicked_hotspot_id(event, hotspots)
+        if clicked_id in id_to_hotspot:
+            st.session_state[selected_key] = clicked_id
 
     with col_callout:
         hotspot = id_to_hotspot[st.session_state[selected_key]]
