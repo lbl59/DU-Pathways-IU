@@ -12,6 +12,8 @@ Lillian Lau<sup>1\*</sup>, Patrick M. Reed<sup>1</sup>,  and David F. Gold<sup>2
 
 :sparkles: [**Explore our Interactive Repository here**](https://lbl59.github.io/DU-Pathways-IU/) :sparkles:
 
+:open_book: [**Read our preprint here**](https://essopenarchive.org/doc/25e5c5c4-75da-4139-be62-af8e7c48fa43) :open_book:
+
 ## :mailbox: Contents
 - [Abstract](#memo-abstract)
 - [Journal Reference](#pencil2-journal-reference)
