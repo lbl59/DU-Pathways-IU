@@ -149,8 +149,7 @@ render_hotspot_explorer(
         "restriction, transfer, and infrastructure triggers are not "
         "implemented exactly as planned. Panels (a) to (d) show the Baseline "
         "pathway strategies; panels (e) to (h) show the IU pathway strategies. "
-        "Click a numbered marker on the figure, or pick a callout from the "
-        "list, to see what that part of the plot shows."
+        "Click a numbered marker on the figure to see what that part of the plot shows."
     ),
     image_relpath="figures/results_fig3_degradation.jpg",
     hotspots=HOTSPOTS,

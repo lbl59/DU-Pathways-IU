@@ -144,8 +144,7 @@ render_hotspot_explorer(
         "This figure shows how the Baseline (green) and IU (orange) pathway "
         "strategies use three adaptive tools: water-use **restrictions**, "
         "treated **transfer** purchases, and **infrastructure** investment. "
-        "Click a numbered marker on the figure, or pick a callout from the "
-        "list, to see what that part of the plot shows."
+        "Click a numbered marker on the figure to see what that part of the plot shows."
     ),
     image_relpath="figures/results_fig4_dvs.jpg",
     hotspots=HOTSPOTS,

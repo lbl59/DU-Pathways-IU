@@ -135,8 +135,7 @@ render_hotspot_explorer(
         "This figure compares the **robustness** of each utility under the "
         "Baseline pathway strategies (green) and the IU pathway strategies "
         "(orange) once they are stress-tested across a broader set of deeply "
-        "uncertain futures. Click a numbered marker on the figure, or pick a "
-        "callout from the list, to see what that part of the plot shows."
+        "uncertain futures. Click a numbered marker on the figure to see what that part of the plot shows."
     ),
     image_relpath="figures/results_fig2_robustness.jpg",
     hotspots=HOTSPOTS,

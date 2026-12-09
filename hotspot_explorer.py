@@ -130,20 +130,13 @@ def render_hotspot_explorer(
         dragmode="pan",
     )
 
-    ids_in_order = [h["id"] for h in hotspots]
-    labels = [f"{i + 1}. [{h['panel']}] {h['title']}" for i, h in enumerate(hotspots)]
-    id_to_label = dict(zip(ids_in_order, labels))
-    label_to_id = dict(zip(labels, ids_in_order))
-
-    radio_key = f"{state_key}_radio_choice"
+    selected_key = f"{state_key}_selected_id"
     plot_key = f"{state_key}_plot"
 
-    # The radio widget below owns the "current selection" state directly (via
-    # its key), so there's a single source of truth. We only ever *write* to
-    # that key before the widget is instantiated (e.g. from a plotly click),
-    # never after.
-    if radio_key not in st.session_state:
-        st.session_state[radio_key] = labels[0]
+    # The id of the hotspot whose explanation is shown. It starts on the first
+    # hotspot and only changes when the user clicks a marker on the figure.
+    if st.session_state.get(selected_key) not in id_to_hotspot:
+        st.session_state[selected_key] = hotspots[0]["id"]
 
     col_fig, col_callout = st.columns([2.2, 1], gap="large")
 
@@ -163,22 +156,17 @@ def render_hotspot_explorer(
             clicked = event["selection"]["points"][0]
             clicked_customdata = clicked.get("customdata")
             clicked_id = clicked_customdata[0] if clicked_customdata else None
-            if clicked_id in id_to_label:
-                st.session_state[radio_key] = id_to_label[clicked_id]
+            if clicked_id in id_to_hotspot:
+                st.session_state[selected_key] = clicked_id
 
     with col_callout:
-        st.subheader("Callouts")
-        picked_label = st.radio(
-            "Or pick a callout directly:",
-            options=labels,
-            key=radio_key,
-            label_visibility="collapsed",
-        )
-        hotspot = id_to_hotspot[label_to_id[picked_label]]
-        st.markdown("---")
+        hotspot = id_to_hotspot[st.session_state[selected_key]]
+        number = hotspots.index(hotspot) + 1
+        st.caption(f"Callout {number} of {len(hotspots)} · {hotspot['panel']}")
         st.markdown(f"### {hotspot['title']}")
-        st.caption(hotspot["panel"])
         st.write(hotspot["text"])
+        st.markdown("---")
+        st.caption("Click another numbered marker on the figure to see its explanation.")
 
     st.markdown("---")
     with st.expander("About this page"):

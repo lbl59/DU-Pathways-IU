@@ -218,7 +218,7 @@ render_hotspot_explorer(
         "Fallsland), their existing and potential water sources, and the "
         "actions available to each. Panel (b) shows the population each "
         "utility serves, and panel (c) shows their demand projections. Click "
-        "a numbered marker on the figure, or pick a callout from the list, to "
+        "a numbered marker on the figure to "
         "learn about each element."
     ),
     image_relpath="figures/regional_test_case.jpg",

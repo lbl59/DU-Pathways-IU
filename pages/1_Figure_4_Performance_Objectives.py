@@ -205,8 +205,7 @@ render_hotspot_explorer(
         "searches: the **Baseline Optimization** (expected performance, "
         "perfect implementation assumed) and the **IU Optimization** (worst "
         "10th-percentile performance, with implementation uncertainty in the "
-        "ROF triggers). Click a numbered marker on the figure, or pick a "
-        "callout from the list, to see what that part of the plot shows."
+        "ROF triggers). Click a numbered marker on the figure to see what that part of the plot shows."
     ),
     image_relpath="figures/results_fig1_objs.jpg",
     hotspots=HOTSPOTS,

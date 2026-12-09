@@ -153,8 +153,7 @@ render_hotspot_explorer(
         "This figure compares the infrastructure pathways of the **IU "
         "compromise** strategy when it is implemented perfectly with those of "
         "its most degraded perturbed instance. Compare it with Figure 9 for the "
-        "Baseline compromise. Click a numbered marker on the figure, or pick a "
-        "callout from the list, to see what that part of the plot shows."
+        "Baseline compromise. Click a numbered marker on the figure to see what that part of the plot shows."
     ),
     image_relpath="figures/results_fig7_infra_iu.jpg",
     hotspots=HOTSPOTS,

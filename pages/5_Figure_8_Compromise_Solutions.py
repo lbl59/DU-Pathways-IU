@@ -167,7 +167,7 @@ render_hotspot_explorer(
         "compromise** (dark brown). It shows their per-utility performance "
         "tradeoffs, robustness, and maximum performance degradation under "
         "worst-case 10th-percentile conditions. Click a numbered marker on the "
-        "figure, or pick a callout from the list, to see what that part of the "
+        "figure to see what that part of the "
         "plot shows."
     ),
     image_relpath="figures/results_fig5_compSols.jpg",

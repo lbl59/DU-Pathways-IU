@@ -194,8 +194,7 @@ render_hotspot_explorer(
         "This figure shows how sensitive each utility's performance is to "
         "implementation uncertainty in its own and its partners' ROF "
         "triggers, for the **Baseline compromise** (panel a) and the **IU "
-        "compromise** (panel b). Click a numbered marker on the figure, or "
-        "pick a callout from the list, to see what that part of the plot "
+        "compromise** (panel b). Click a numbered marker on the figure to see what that part of the plot "
         "shows."
     ),
     image_relpath="figures/results_fig8_sensitivity_analysis.jpg",

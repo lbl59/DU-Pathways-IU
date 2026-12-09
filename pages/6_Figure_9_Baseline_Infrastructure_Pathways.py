@@ -165,8 +165,7 @@ render_hotspot_explorer(
         "This figure compares the infrastructure pathways of the **Baseline "
         "compromise** strategy when it is implemented perfectly with those of "
         "its perturbed instance that suffers the worst performance "
-        "degradation. Click a numbered marker on the figure, or pick a callout "
-        "from the list, to see what that part of the plot shows."
+        "degradation. Click a numbered marker on the figure to see what that part of the plot shows."
     ),
     image_relpath="figures/results_fig6_infra_baseline.jpg",
     hotspots=HOTSPOTS,
