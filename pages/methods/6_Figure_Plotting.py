@@ -98,7 +98,7 @@ HELPER_SCRIPTS = [
 DRIVER_SCRIPTS = [
     dict(
         name="plot_results_fig1_objs_parallel.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 4)",
         description=(
             "Generates a parallel-coordinates figure of the DU-optimization "
             "objective tradeoffs (regional, `avg`/`p90` mode configurable), "
@@ -109,7 +109,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig1_objs_scatter.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 4)",
         description=(
             "Builds a 2-color-gradient scatterplot (restriction frequency "
             "as color, peak financial cost as marker size) comparing two "
@@ -119,7 +119,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig2_robustness.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 5)",
         description=(
             "Reads precomputed robustness CSVs "
             "(`results/DU Reevaluation/robustness_sim_<mode>_refset_{IU,base}.csv`) "
@@ -130,7 +130,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig3_degradation.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 6)",
         description=(
             "Loads original (non-perturbed) IU and base objective sets from "
             "`results/DU Optimization/`, combines them with "
@@ -142,7 +142,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig4_dvs.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 7)",
         description=(
             "Plots decision-variable distributions (trigger and allocation "
             "DVs) comparing base vs. IU truncated non-dominated solution "
@@ -153,7 +153,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig5_degradation.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 8)",
         description=(
             "Plots perturbation degradation statistics for two selected "
             "solutions (base #29, IU #401) from "
@@ -163,7 +163,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig5_parallel.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 8)",
         description=(
             "Parallel-coordinates comparison of base vs. IU objective "
             "tradeoffs for a chosen utility, highlighting two specific "
@@ -173,7 +173,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig5_robustness.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 8)",
         description=(
             "3D scatter plot of robustness (Watertown/Dryville/Fallsland "
             "axes) for all base and IU solutions, highlighting selected "
@@ -183,7 +183,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig6_fig7_matchstick.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figures 9-10)",
         description=(
             "'Matchstick'-style plot of percent-change in objectives due to "
             "the worst-case perturbation instance for a chosen solution "
@@ -195,7 +195,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig6_fig7_pathways.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figures 9-10)",
         description=(
             "Plots clustered infrastructure-development pathways (using "
             "`helper_plot_pathways_functions`) for a selected solution/RDM "
@@ -205,7 +205,7 @@ DRIVER_SCRIPTS = [
     ),
     dict(
         name="plot_results_fig8_sensitivity_analysis.py",
-        kind="Figure driver",
+        kind="Figure driver (paper Figure 11)",
         description=(
             "Builds an 'owner bubble matrix' sensitivity-analysis figure "
             "showing which utility's decision variables most affect "

@@ -59,7 +59,7 @@ render_method_step(
     scripts=SCRIPTS,
     about_text=(
         "The robustness scores computed in this step feed directly into "
-        "Figure 2 (robustness rankings) and Figure 3 (performance "
+        "Figure 5 (robustness rankings) and Figure 6 (performance "
         "degradation) in Step 6. See `scripts/4-DU Reevaluation` in the "
         "repository for the underlying code."
     ),

@@ -96,7 +96,7 @@ render_method_step(
     about_text=(
         "The output of this step is the raw, seed-by-seed Pareto front "
         "later merged and re-evaluated in Steps 4-5, and visualized as "
-        "Figure 1 in Step 6. See `scripts/3-DU Optimization` in the "
+        "Figure 4 in Step 6. See `scripts/3-DU Optimization` in the "
         "repository for the underlying code."
     ),
 )

@@ -6,141 +6,136 @@ HOTSPOTS = [
     dict(
         id="overview",
         x=400, y=55, panel="(a)",
-        title="Sedento Valley Test Case — overview",
+        title="Sedento Valley test case: overview",
         text=(
-            "Panel (a) shows the Sedento Valley regional test case: a stylised "
-            "representation of three cooperating water utilities — **Watertown**, "
-            "**Dryville**, and **Fallsland** — along with their existing and "
-            "potential water sources and the supply/transfer connections between "
-            "them. Panels (b) and (c) provide supporting context: how large each "
-            "utility's customer base is, and how demand is projected to grow over "
-            "the 55-year simulation horizon."
-        ),
-    ),
-    dict(
-        id="autumn_lake",
-        x=525, y=145, panel="(a)",
-        title="Autumn Lake",
-        text=(
-            "Autumn Lake is a major existing surface-water reservoir in the "
-            "region. It supplies water directly to Fallsland and, through "
-            "treated-transfer connections, can supply Dryville as well. "
-            "Fallsland's access to Autumn Lake gives it relatively high baseline "
-            "supply capacity, reflected in the smaller share of Fallsland's "
-            "expansion options that involve entirely new infrastructure."
-        ),
-    ),
-    dict(
-        id="fallsland",
-        x=650, y=280, panel="(a)",
-        title="Fallsland utility",
-        text=(
-            "Fallsland is the largest of the three utilities by population "
-            "served (~570 k, see panel b) and consequently has the highest "
-            "absolute demand trajectory (see panel c). It has access to Autumn "
-            "Lake and can build a joint **New River Reservoir** co-invested with "
-            "Watertown, can implement water restrictions, invest in water-reuse, "
-            "and purchase treated water from Dryville. Because it co-invests in "
-            "New River Reservoir with Watertown, Fallsland's infrastructure "
-            "decisions are tightly coupled to Watertown's."
-        ),
-    ),
-    dict(
-        id="dryville",
-        x=385, y=400, panel="(a)",
-        title="Dryville utility",
-        text=(
-            "Dryville is the mid-sized utility (~330 k population, panel b) and "
-            "the most self-reliant in terms of infrastructure options: it can "
-            "expand Sugar Creek Reservoir (high and low expansions), draw from "
-            "College Rock Reservoir, implement water restrictions, invest in "
-            "water-reuse, and purchase treated transfers from its partners. "
-            "This breadth of local options is one reason Dryville can achieve "
-            "the largest robustness gains of the three utilities when moving "
-            "from Baseline DU to IU-DU optimization (see Figure 2)."
+            "The Sedento Valley is a three-utility urban water supply "
+            "benchmark for designing cooperative water supply management and "
+            "investment pathway strategies under deep uncertainty. "
+            "**Watertown**, **Dryville**, and **Fallsland** face growing "
+            "demands that shrink their capacity-to-demand ratios, deeply "
+            "uncertain drought extremes, and the financial risks of supply "
+            "expansion (stranded assets, sunk costs, uncertain interest rates, "
+            "and unpredictable permitting and construction times). They "
+            "experience these drought-driven risks unequally because of "
+            "differences in their watersheds, their disproportionate supply "
+            "allocations from Lake Michael, and their very different demands "
+            "and growth rates."
         ),
     ),
     dict(
         id="watertown",
         x=500, y=645, panel="(a)",
-        title="Watertown utility",
+        title="Watertown (peach)",
         text=(
-            "Watertown is the smallest utility (~150 k population, panel b), "
-            "with lower absolute demand but tighter supply headroom. It can "
-            "expand Lake Michael, co-build the New River Reservoir with "
-            "Fallsland, implement water restrictions, and invest in "
-            "infrastructure. The joint New River Reservoir is the key "
-            "cooperative infrastructure investment in this test case: "
-            "both Watertown and Fallsland must agree to build it, creating "
-            "a dependency between their pathway decisions."
+            "Watertown serves the smallest population but has the highest "
+            "supply-to-demand ratio in the region. It draws from Lake Michael, "
+            "where it has the largest allocation, and from College Rock "
+            "Reservoir. It **sells treated transfers** to Dryville and "
+            "Fallsland (dashed arrows) rather than buying them. It can restrict "
+            "water use, invest in infrastructure, and add water reuse. Because "
+            "new supply at Watertown can flow to its partners as transfers, its "
+            "infrastructure investments can raise the robustness of the whole "
+            "region (see Figure 8)."
+        ),
+    ),
+    dict(
+        id="dryville",
+        x=385, y=400, panel="(a)",
+        title="Dryville (grey)",
+        text=(
+            "Dryville serves a moderate population. It has direct access to "
+            "Autumn Lake and can build its own infrastructure independently, "
+            "including the potential Sugar Creek Reservoir and water reuse. Its "
+            "main form of regional cooperation is buying treated transfers from "
+            "Watertown, alongside water restrictions. This limits its exposure "
+            "to its partners' investment actions and is why Dryville gains the "
+            "most robustness (up to 35%) under the IU strategies (see Figure "
+            "5)."
+        ),
+    ),
+    dict(
+        id="fallsland",
+        x=650, y=280, panel="(a)",
+        title="Fallsland (green)",
+        text=(
+            "Fallsland serves the largest population and has the highest, "
+            "fastest-growing demand, but the smallest supply-to-demand ratio in "
+            "the region. It draws from Autumn Lake, can restrict water use, "
+            "buy treated transfers from Watertown, add water reuse, and must "
+            "co-invest with Watertown in the New River Reservoir. This makes "
+            "Fallsland the utility most exposed to counterparty risk when "
+            "cooperative actions are not implemented as planned (see Figures 9 "
+            "and 11)."
+        ),
+    ),
+    dict(
+        id="autumn_lake",
+        x=480, y=110, panel="(a)",
+        title="Autumn Lake",
+        text=(
+            "Autumn Lake is an existing reservoir that supplies Dryville and "
+            "Fallsland through existing water treatment plant (WTP) connections "
+            "(grey arrows)."
         ),
     ),
     dict(
         id="sugar_creek",
-        x=135, y=310, panel="(a)",
-        title="Sugar Creek Reservoir (Dryville)",
+        x=165, y=250, panel="(a)",
+        title="Sugar Creek Reservoir (potential, Dryville)",
         text=(
-            "Sugar Creek Reservoir is an existing reservoir available to "
-            "Dryville. It can be expanded — at either a 'high' or 'low' capacity "
-            "increment — as one of Dryville's local infrastructure options. The "
-            "dashed triangles to the left represent these two potential expansion "
-            "tiers. Choosing when (or whether) to invest in Sugar Creek vs. "
-            "buying treated transfers vs. relying on College Rock is a core "
-            "decision in Dryville's pathway strategies."
+            "Sugar Creek Reservoir is a potential new reservoir (dashed "
+            "triangle) that could supply Dryville. It is Dryville's main "
+            "infrastructure investment option."
         ),
     ),
     dict(
         id="college_rock",
-        x=110, y=515, panel="(a)",
-        title="College Rock Reservoir (Dryville)",
+        x=110, y=575, panel="(a)",
+        title="College Rock Reservoir (Watertown)",
         text=(
-            "College Rock Reservoir is another potential supply source for "
-            "Dryville, shown here as a dashed (potential) reservoir triangle. "
-            "Unlike Sugar Creek, College Rock represents a larger-scale option "
-            "that Dryville can draw on if demand growth outpaces Sugar Creek's "
-            "capacity — or if treated-transfer costs from partners become "
-            "prohibitive."
+            "College Rock Reservoir is an existing reservoir connected to "
+            "Watertown's water treatment plant. Watertown can invest in a low "
+            "or a high expansion of it (the dashed triangles labelled 'High and "
+            "low expansions'). Both appear as infrastructure options in "
+            "Watertown's pathways in Figures 9 and 10."
         ),
     ),
     dict(
         id="lake_michael",
         x=285, y=670, panel="(a)",
-        title="Lake Michael (Watertown)",
+        title="Lake Michael",
         text=(
-            "Lake Michael is an existing reservoir that Watertown currently draws "
-            "from. Watertown can invest to expand its intake or treatment capacity "
-            "at this source as part of its local infrastructure portfolio, "
-            "independent of the cooperative New River Reservoir decision."
+            "Lake Michael is an existing shared reservoir. Each utility "
+            "requests a share of it, and the maximum Lake Michael allocation "
+            "(LMA) a utility can request is one of its decision variables. "
+            "Watertown has the largest allocation and draws on it directly "
+            "through its water treatment plant."
         ),
     ),
     dict(
         id="new_river",
-        x=695, y=565, panel="(a)",
-        title="New River Reservoir (Watertown + Fallsland, joint)",
+        x=733, y=537, panel="(a)",
+        title="New River Reservoir (joint: Watertown and Fallsland)",
         text=(
-            "New River Reservoir is the key **cooperative infrastructure** in "
-            "this test case: it is jointly built and shared by Watertown and "
-            "Fallsland. Neither utility can build it alone — both must agree and "
-            "invest. This creates the core implementation-uncertainty challenge "
-            "addressed by IU-DU optimization: Watertown's pathway may call for "
-            "New River, but if Fallsland's doesn't (or delays), Watertown's "
-            "strategy may not perform as planned."
+            "New River Reservoir is the key **cooperative infrastructure** "
+            "investment: a potential reservoir jointly financed by Watertown "
+            "and Fallsland. If either partner deviates from its planned "
+            "investment timing, the other may carry a heavier debt burden than "
+            "planned while getting less of the supply it needs. This is a core "
+            "source of the counterparty risk that the DU Pathways IU framework "
+            "addresses."
         ),
     ),
     dict(
         id="cooperative_transfers",
-        x=490, y=485, panel="(a)",
-        title="Cooperative treated-water transfers",
+        x=440, y=500, panel="(a)",
+        title="Treated transfers",
         text=(
-            "The blue arrows in panel (a) indicate treated-water supply "
-            "connections. A utility with surplus treated capacity can sell water "
-            "to a partner facing shortage. These **treated transfers** are a "
-            "key flexibility mechanism in Sedento Valley: rather than each "
-            "utility always building its own infrastructure, a low-cost surplus "
-            "at one utility can satisfy near-term shortfalls at another. IU-DU "
-            "strategies need to account for the possibility that a partner's "
-            "actual available surplus may differ from what was assumed during "
-            "optimization."
+            "The dashed arrows show Watertown selling treated water to Dryville "
+            "and Fallsland. The utilities have historically managed their "
+            "differences through cooperative short-term water use restrictions "
+            "and treated transfer purchases (the black icons beside each "
+            "utility)."
         ),
     ),
     dict(
@@ -148,14 +143,15 @@ HOTSPOTS = [
         x=175, y=920, panel="(a) Legend",
         title="Reading the legend",
         text=(
-            "The legend explains the icons and arrow types used in panel (a). "
-            "Solid triangles = existing reservoirs. Dashed triangles = potential "
-            "new reservoirs (infrastructure investment options). Solid blue arrows "
-            "= current supply/treated-water connections. Dashed blue arrows = "
-            "potential supply connections. Grey arrows = existing WTP "
-            "(water-treatment plant) connections. The restriction, reuse, and "
-            "infrastructure-investment icons beside each utility name indicate "
-            "the local action types available to that utility."
+            "Solid triangles are existing reservoirs and dashed triangles are "
+            "potential new reservoirs. Dashed grey arrows show treated water "
+            "sales, solid blue arrows show supply, grey arrows with dots show "
+            "existing WTP connections, and dotted blue arrows show potential "
+            "future supply. The icons beside each utility show the actions it "
+            "can take: water restrictions, treated transfers, infrastructure "
+            "investment, and potential water reuse. The full list of "
+            "infrastructure options is in Supporting Information Tables S1 to "
+            "S3."
         ),
     ),
     dict(
@@ -163,90 +159,77 @@ HOTSPOTS = [
         x=1155, y=85, panel="(b)",
         title="Population serviced by utility",
         text=(
-            "Panel (b) ranks the three utilities by the number of customers "
-            "they serve. Fallsland (~570 k) is by far the largest, Dryville "
-            "is mid-sized (~330 k), and Watertown is the smallest (~150 k). "
-            "These population differences drive the absolute scale of each "
-            "utility's demand trajectory in panel (c) and affect how costly "
-            "supply shortfalls are for each — a shortage that affects 570 k "
-            "people is more consequential than one affecting 150 k."
+            "Fallsland serves the largest population (roughly 480,000), "
+            "Dryville a moderate one (roughly 340,000), and Watertown the "
+            "smallest (roughly 180,000)."
         ),
     ),
     dict(
         id="panel_b_fallsland",
-        x=1270, y=190, panel="(b)",
+        x=1270, y=148, panel="(b)",
         title="Fallsland: largest population",
         text=(
-            "Fallsland's bar extends to roughly 570 k, making it the dominant "
-            "demand driver in the region. Its large customer base means that "
-            "even small per-capita shortfalls translate into very large total "
-            "volume deficits — creating strong pressure on Fallsland to maintain "
-            "high reliability and to invest in sufficient supply capacity."
+            "Fallsland's large customer base drives its high demand and, "
+            "combined with its small supply-to-demand ratio, puts it under "
+            "strong pressure to secure additional supply through transfers and "
+            "the shared New River Reservoir."
         ),
     ),
     dict(
         id="panel_c_title",
-        x=1155, y=600, panel="(c)",
-        title="Demand Growth Projections",
+        x=1155, y=510, panel="(c)",
+        title="Demand growth projections",
         text=(
-            "Panel (c) shows each utility's projected annual water demand over "
-            "the 55-year simulation. Demand is not static: all three utilities "
-            "grow, but at different rates. This non-stationary demand is one "
-            "source of deep uncertainty — the actual trajectory depends on "
-            "population growth rates, per-capita usage trends, and economic "
-            "conditions, none of which are known with certainty decades in advance. "
-            "DU Pathways optimization tests strategies across many plausible "
-            "demand trajectories rather than a single forecast."
+            "Panel (c) shows each utility's annual demand over 60 years. The "
+            "first 15 years come from the utilities' historical records, and "
+            "the remaining 45 years are projected demand growth, which is the "
+            "planning horizon. Demand growth is a deeply uncertain factor: "
+            "during the experiments a demand growth multiplier between 0.25 "
+            "and 2.25 is sampled across the states of the world."
         ),
     ),
     dict(
         id="panel_c_fallsland",
-        x=1445, y=760, panel="(c)",
-        title="Fallsland demand: highest and fastest-growing",
+        x=1445, y=650, panel="(c)",
+        title="Fallsland: highest and fastest-growing demand",
         text=(
-            "Fallsland's demand (teal line) starts highest (~60 MGD) and grows "
-            "the fastest, reaching roughly 125 MGD by year 55. This sustained "
-            "growth pressure means Fallsland's pathway strategies must plan for "
-            "substantial additional supply capacity over the simulation horizon "
-            "— either through New River Reservoir, expanded Autumn Lake access, "
-            "treated transfers, or water-reuse investments."
+            "Fallsland's demand (teal) starts near 60 MGD and roughly doubles "
+            "to about 120 MGD by the end of the simulation."
         ),
     ),
     dict(
         id="panel_c_dryville_watertown",
-        x=1445, y=970, panel="(c)",
-        title="Dryville and Watertown: similar-scale but distinct trajectories",
+        x=1445, y=830, panel="(c)",
+        title="Dryville and Watertown: similar demand trajectories",
         text=(
-            "Dryville (dark grey solid line) and Watertown (orange dashed line) "
-            "begin at similar demand levels (~25–30 MGD) and follow broadly "
-            "parallel growth trajectories, reaching roughly 45–50 MGD by year "
-            "55. Despite their similar scales, they rely on different "
-            "infrastructure options and cooperative partners, so their optimal "
-            "pathway strategies tend to diverge."
+            "Dryville (dark grey) and Watertown (dashed peach) start at roughly "
+            "25–30 MGD and grow to about 45 MGD. Despite similar demands, "
+            "Watertown has far more supply relative to its demand, which is why "
+            "it can sell treated transfers to its partners."
         ),
     ),
 ]
 
 render_hotspot_explorer(
-    page_heading="Regional Test Case: Sedento Valley — Interactive Explorer",
+    page_heading="Figure 1: Sedento Valley Regional Test Case — Interactive Explorer",
     intro=(
-        "This figure introduces the **Sedento Valley** regional test case used "
-        "throughout this study. Panel (a) shows the network of three cooperating "
-        "water utilities (Watertown, Dryville, Fallsland), their water sources, "
-        "and the supply/transfer connections between them. Panel (b) shows each "
-        "utility's customer population, and panel (c) shows projected demand growth "
-        "over the 55-year simulation horizon. Click a numbered marker on the figure "
-        "— or pick a callout from the list — to learn about each element."
+        "This figure introduces the **Sedento Valley** regional test case. "
+        "Panel (a) shows the three cooperating utilities (Watertown, Dryville, "
+        "Fallsland), their existing and potential water sources, and the "
+        "actions available to each. Panel (b) shows the population each "
+        "utility serves, and panel (c) shows their demand projections. Click "
+        "a numbered marker on the figure, or pick a callout from the list, to "
+        "learn about each element."
     ),
     image_relpath="figures/regional_test_case.jpg",
     hotspots=HOTSPOTS,
     state_key="rtc",
     about_text=(
-        "This explorer overlays clickable hotspots on the published static figure "
-        "(`figures/regional_test_case.jpg`). Hotspot coordinates were placed by eye "
-        "against the three panels: the Sedento Valley network schematic (a), the "
-        "population bar chart (b), and the demand-growth projection curves (c). "
-        "Callout text is grounded in the regional test case description from the "
-        "accompanying manuscript and the WaterPaths simulation framework documentation."
+        "This explorer overlays clickable hotspots on the published static "
+        "figure (`figures/regional_test_case.jpg`, Figure 1 in the paper). "
+        "Callout text is drawn from Section 2 ('Regional Test Case') of the "
+        "manuscript, its Figure 1 caption, and the utility characteristics "
+        "discussed in Sections 5.2 and 5.4. Population values are read from "
+        "panel (b)."
     ),
 )

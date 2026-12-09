@@ -75,9 +75,9 @@ render_method_step(
     folder_relpath="scripts/5-IU Reevaluation",
     scripts=SCRIPTS,
     about_text=(
-        "The perturbed-solution re-evaluations produced here feed Figure 3 "
-        "(degradation), Figure 6 (infrastructure timing), and Figure 7 "
-        "(sensitivity analysis) in Step 6. See "
+        "The perturbed-solution re-evaluations produced here feed Figure 6 "
+        "(degradation), Figures 9-10 (infrastructure pathways), and Figure "
+        "11 (sensitivity analysis) in Step 6. See "
         "`scripts/5-IU Reevaluation` in the repository for the underlying "
         "code."
     ),

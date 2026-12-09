@@ -15,13 +15,13 @@ GALLERY_COLUMNS = 3
 
 
 def _label_from_filename(path: Path) -> str:
-    """Turn '1_Figure_1_Performance_Objectives.py' into 'Figure 1 Performance Objectives'."""
+    """Turn '1_Figure_4_Performance_Objectives.py' into 'Figure 4 Performance Objectives'."""
     stem = re.sub(r"^\d+_?", "", path.stem)
     return stem.replace("_", " ").strip()
 
 
 def _figure_number(path: Path) -> str | None:
-    """Turn '1_Figure_1_Performance_Objectives.py' into '1'."""
+    """Turn '1_Figure_4_Performance_Objectives.py' into '1'."""
     match = re.match(r"^(\d+)_", path.stem)
     return match.group(1) if match else None
 
@@ -47,7 +47,7 @@ def _discover_figure_pages() -> list[tuple[Path, str]]:
 
 
 def _url_path_for(label: str) -> str:
-    """Turn 'Figure 1 Performance Objectives' into 'Figure_1_Performance_Objectives'."""
+    """Turn 'Figure 4 Performance Objectives' into 'Figure_4_Performance_Objectives'."""
     return label.replace(" ", "_")
 
 
@@ -77,7 +77,7 @@ def render_home() -> None:
         "Learn about the Sedento Valley regional test case, and browse "
         "interactive, clickable versions of all results figures from the "
         "paper, including performance trade-offs, robustness, degradation, "
-        "decision variables, compromise solutions, infrastructure timing, and "
+        "decision variables, compromise solutions, infrastructure pathways, and "
         "sensitivity analysis."
     )
     st.page_link(regional_test_case_page, label="Open Regional Test Case Explorer", icon="🗺️")
