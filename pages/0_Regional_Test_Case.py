@@ -9,17 +9,16 @@ HOTSPOTS = [
         title="Sedento Valley test case: overview",
         text=(
             "The Sedento Valley is a three-utility urban water supply "
-            "benchmark for designing cooperative water supply management and "
-            "investment pathway strategies under deep uncertainty. "
+            "benchmarking test case for designing cooperative water supply "
+            "management and investment pathway strategies under deep uncertainty. "
             "**Watertown**, **Dryville**, and **Fallsland** face growing "
             "demands that shrink their capacity-to-demand ratios, deeply "
             "uncertain drought extremes, and the financial risks of supply "
             "expansion (stranded assets, sunk costs, uncertain interest rates, "
             "and unpredictable permitting and construction times). They "
             "experience these drought-driven risks unequally because of "
-            "differences in their watersheds, their disproportionate supply "
-            "allocations from Lake Michael, and their very different demands "
-            "and growth rates."
+            "their disproportionate supply allocations from Lake Michael, "
+            "and their very different demands and growth rates."
         ),
     ),
     dict(
@@ -43,7 +42,7 @@ HOTSPOTS = [
         x=385, y=400, panel="(a)",
         title="Dryville (grey)",
         text=(
-            "Dryville serves a moderate population. It has direct access to "
+            "Dryville serves a medium-sized population. It has direct access to "
             "Autumn Lake and can build its own infrastructure independently, "
             "including the potential Sugar Creek Reservoir and water reuse. Its "
             "main form of regional cooperation is buying treated transfers from "
@@ -117,8 +116,8 @@ HOTSPOTS = [
         x=733, y=537, panel="(a)",
         title="New River Reservoir (joint: Watertown and Fallsland)",
         text=(
-            "New River Reservoir is the key **cooperative infrastructure** "
-            "investment: a potential reservoir jointly financed by Watertown "
+            "New River Reservoir is the **key cooperative infrastructure "
+            "investment**: a potential reservoir jointly financed by Watertown "
             "and Fallsland. If either partner deviates from its planned "
             "investment timing, the other may carry a heavier debt burden than "
             "planned while getting less of the supply it needs. This is a core "
